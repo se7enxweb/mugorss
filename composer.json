@@ -1,7 +1,7 @@
 {
   "name": "mugoweb/mugo_rss",
   "description": "eZ Publish extension for a simple RSS framework",
-  "type": "ezpublish-legacy-extension",
+  "type": "exponential-extension",
   "license": "GPL-2.0-only",
   "authors": [
     {
@@ -13,6 +13,7 @@
     "ezsystems/ezpublish-legacy-installer": "*"
   },
   "extra": {
+    "exponential": { "status": "approved" },
     "ezpublish-legacy-extension-name": "mugorss"
   }
 }
