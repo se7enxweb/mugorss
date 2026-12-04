@@ -11,7 +11,7 @@ class mugorssInfo
     static function info()
     {
         return array( 'Name'      => "<a href='http://www.mugo.ca'>Mugo RSS</a>",
-                      'Version'   => '1.0',
+                      'Version'   => '1.1',
                       'Official status'   => 'Approved',
                       'Copyright' => "Copyright (C) <a href='http://www.mugo.ca'>Mugo Web</a>",
                       'License'   => 'GNU General Public License v2.0',

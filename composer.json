@@ -1,6 +1,6 @@
 {
-  "name": "mugoweb/mugo_rss",
-  "description": "eZ Publish extension for a simple RSS framework",
+  "name": "se7enxweb/mugorss",
+  "description": "A framework for displaying and exporting RSS feeds in Exponential.",
   "type": "exponential-extension",
   "license": "GPL-2.0-only",
   "authors": [
